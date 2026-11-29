@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FIRE GRAPHICS | Graphic Design Studio, Sri Lanka</title>
+<meta name="description" content="FIRE GRAPHICS is a Sri Lankan graphic design studio led by D.M. Methuja Sandayuru. Posters, logos, flyers, social media designs, business cards, banners and T-shirt designs.">
+<meta name="keywords" content="graphic designer Sri Lanka, poster design, logo design, flyer design, social media design, business card, banner, T-shirt design, FIRE GRAPHICS">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="FIRE GRAPHICS | We create. You inspire.">
+<meta property="og:description" content="Professional graphic design solutions from Sri Lanka.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"FIRE GRAPHICS","description":"Graphic design and creative services","founder":"D.M. Methuja Sandayuru","areaServed":"Sri Lanka","telephone":"+94705543988"}</script>
+<style>
+:root{--bg:#000;--sf:#121212;--ln:#2b2b2b;--or:#ff5a1f;--wh:#fff;--mu:#a9a9a9;--hd:'Bricolage Grotesque','Arial Black',Impact,sans-serif;--bd:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg)}
+body{background:var(--bg);color:var(--wh);font:400 1.05rem/1.65 var(--bd);overflow-x:hidden;padding-top:env(safe-area-inset-top,0px)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+h1,h2,h3{font-family:var(--hd);font-weight:800;line-height:.95;letter-spacing:-.025em}
+h2{font-size:clamp(2.2rem,6vw,4.6rem);margin-bottom:1rem}
+section{padding:clamp(64px,10vw,130px) var(--pad)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mu);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.7rem;border-radius:999px;font:500 1rem var(--bd);border:2px solid var(--wh);cursor:pointer;background:transparent;color:var(--wh);transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.pri{background:var(--or);border-color:var(--or);color:#000;font-weight:500}
+.btn.pri:hover{background:var(--wh);border-color:var(--wh)}
+.btn.sec:hover{background:var(--wh);color:#000}
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.sc{background:rgba(0,0,0,.88);backdrop-filter:blur(12px);border-color:var(--ln)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 var(--pad);max-width:1400px;margin:0 auto}
+.brand img{height:44px;width:auto}
+.links{display:flex;gap:2rem;list-style:none}
+.links a{font-size:.95rem;color:var(--mu);transition:color .2s;padding:.4rem 0;border-bottom:2px solid transparent}
+.links a:hover,.links a.on{color:var(--wh);border-color:var(--or)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--wh)}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:6px auto;transition:transform .3s,opacity .3s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+/* hero */
+#home{min-height:100svh;display:grid;align-items:center;padding-top:110px;position:relative;overflow:hidden}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(3.2rem,10.5vw,9rem);text-transform:uppercase}
+.hero h1 .l2{color:var(--or);display:block}
+.hero p.sub{font-size:clamp(1.1rem,2vw,1.4rem);margin:1.6rem 0 2.2rem;color:var(--mu)}
+.cta{display:flex;flex-wrap:wrap;gap:1rem}
+.lg{max-width:460px;margin-left:auto;width:100%;aspect-ratio:1;background:var(--or);border-radius:32px;display:grid;place-items:center;padding:12%;box-shadow:0 30px 80px rgba(255,90,31,.28);opacity:0;animation:up 1s .3s cubic-bezier(.2,.8,.2,1) forwards}
+.lg img{width:100%;height:auto;max-height:100%;object-fit:contain}
+.in>*{opacity:0;transform:translateY(34px);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+.in>*:nth-child(2){animation-delay:.12s}.in>*:nth-child(3){animation-delay:.24s}.in>*:nth-child(4){animation-delay:.36s}
+@keyframes up{to{opacity:1;transform:none}}
+/* marquee */
+.mq{border-block:1px solid var(--ln);background:var(--or);color:#000;overflow:hidden;white-space:nowrap;padding:1rem 0}
+.mq div{display:inline-flex;gap:2.5rem;animation:mq 32s linear infinite;font:800 clamp(1.1rem,2.4vw,1.6rem) var(--hd);text-transform:uppercase;padding-right:2.5rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,90px);align-items:center}
+.about img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%;max-width:440px}
+.about p{margin-bottom:1.1rem;color:#d4d4d4;max-width:60ch}
+.words{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.words span{border:1px solid var(--ln);border-radius:999px;padding:.4rem 1.1rem;font:800 1rem var(--hd)}
+.words span:hover{border-color:var(--or);color:var(--or)}
+/* services */
+.svc{margin-top:2.5rem;border-top:1px solid var(--ln);display:grid;grid-template-columns:1fr 1fr;column-gap:3rem}
+.svc div{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.5rem .4rem;border-bottom:1px solid var(--ln);transition:padding .3s,background .3s,color .3s;cursor:default}
+.svc h3{font-size:clamp(1.4rem,3vw,2.1rem)}
+.svc p{color:var(--mu);font-size:.95rem;max-width:26ch;text-align:right}
+.svc div:hover{background:var(--or);color:#000;padding-inline:1.2rem}
+.svc div:hover p{color:#000}
+/* portfolio */
+.filters{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.8rem 0 2.4rem}
+.filters button{font:500 .95rem var(--bd);color:var(--wh);background:none;border:1px solid var(--ln);border-radius:999px;padding:.55rem 1.3rem;cursor:pointer;transition:all .25s}
+.filters button:hover{border-color:var(--or)}
+.filters button[aria-pressed=true]{background:var(--wh);color:#000;border-color:var(--wh)}
+.grid{columns:270px;column-gap:1.4rem}
+.it{position:relative;border:0;padding:0;background:var(--sf);border-radius:18px;overflow:hidden;cursor:zoom-in;display:block;width:100%;margin:0 0 1.4rem;break-inside:avoid;color:inherit;text-align:left;transition:transform .4s,opacity .4s}
+.it.h{display:none}
+.it img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.it .cap{position:absolute;inset:auto 0 0;padding:3rem 1.2rem 1.1rem;background:linear-gradient(transparent,rgba(0,0,0,.92));transform:translateY(100%);transition:transform .4s}
+.it .cap b{font:800 1.2rem var(--hd);display:block}
+.it .cap span{color:var(--or);font-size:.9rem}
+.it:hover img,.it:focus-visible img{transform:scale(1.06)}
+.it:hover .cap,.it:focus-visible .cap{transform:none}
+.it:hover{transform:translateY(-6px)}
+@media(hover:none){.it .cap{transform:none}}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:4vh 4vw}
+.lb.o{display:flex;animation:fd .25s}
+@keyframes fd{from{opacity:0}}
+.lb img{max-height:86vh;max-width:min(92vw,1100px);object-fit:contain;border-radius:10px}
+.lb button{position:absolute;background:var(--sf);color:#fff;border:1px solid var(--ln);width:48px;height:48px;border-radius:50%;font-size:1.5rem;cursor:pointer}
+.lb button:hover{background:var(--or);color:#000}
+.lb .x{top:calc(14px + env(safe-area-inset-top,0px));right:14px}.lb .p{left:14px}.lb .n{right:14px}
+.lb .t{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:var(--mu);font-size:.95rem}
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem;margin-top:2.5rem}
+.why div{background:var(--sf);border-radius:20px;padding:2rem 1.6rem;border-top:4px solid var(--or);transition:transform .3s}
+.why div:hover{transform:translateY(-6px)}
+.why svg{width:40px;height:40px;stroke:var(--or);fill:none;stroke-width:1.8;margin-bottom:1.2rem}
+.why h3{font-size:1.6rem;margin-bottom:.6rem}
+.why p{color:var(--mu);font-size:.98rem}
+/* contact */
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px)}
+.big{display:inline-flex;align-items:center;gap:.8rem;margin:1.6rem 0 .8rem;background:#25d366;color:#000;font:800 1.15rem var(--hd);padding:1.05rem 1.8rem;border-radius:999px;transition:transform .25s,box-shadow .25s}
+.big:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(37,211,102,.35)}
+.big svg,.fab svg{width:26px;height:26px;fill:currentColor}
+.num{color:var(--mu)}
+.soc{display:flex;gap:.8rem;margin-top:2rem;flex-wrap:wrap}
+.soc a{border:1px solid var(--ln);border-radius:999px;padding:.5rem 1.2rem;transition:all .25s}
+.soc a:hover{background:var(--or);color:#000;border-color:var(--or)}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.4rem;font-size:.92rem;color:var(--mu)}
+input,select,textarea{font:400 1rem var(--bd);background:var(--sf);color:var(--wh);border:1px solid var(--ln);border-radius:12px;padding:.9rem 1rem;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--or);box-shadow:0 0 0 3px rgba(255,90,31,.25)}
+textarea{min-height:130px;resize:vertical}
+.msg{min-height:1.4em;color:var(--or);font-size:.95rem}
+footer{border-top:1px solid var(--ln);padding:2rem var(--pad) calc(2rem + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--mu);font-size:.92rem}
+footer img{height:38px;width:auto}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#000;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.6);animation:pl 2.8s infinite}
+.fab svg{width:32px;height:32px}
+.fab:hover{transform:scale(1.1)}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 10px 30px rgba(0,0,0,.6)}70%,100%{box-shadow:0 0 0 22px rgba(37,211,102,0),0 10px 30px rgba(0,0,0,.6)}}
+@media(max-width:900px){
+.hero,.about,.ct{grid-template-columns:1fr}
+.lg{margin:1.5rem auto 0;max-width:320px}
+.about img{max-width:340px}
+.svc{grid-template-columns:1fr}
+.burger{display:block}
+.links{position:fixed;inset:68px 0 auto 0;background:rgba(0,0,0,.97);flex-direction:column;gap:0;padding:1rem var(--pad) 2rem;border-bottom:1px solid var(--ln);transform:translateY(-130%);transition:transform .35s;visibility:hidden}
+.links.o{transform:none;visibility:visible}
+.links a{display:block;padding:1rem 0;font-size:1.3rem;border-bottom:1px solid var(--ln)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.in>*,.lg{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="top"><nav aria-label="Main">
+<a class="brand" href="#home" aria-label="FIRE GRAPHICS home"><img src="images/logo.png" alt="FIRE GRAPHICS logo" width="44" height="44"></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="lk"><span></span><span></span><span></span></button>
+<ul class="links" id="lk">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#why">Why me</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></header>
+
+<main>
+<section id="home">
+<div class="wrap hero">
+<div class="in">
+<h1>We create.<span class="l2">You inspire.</span></h1>
+<p class="sub">Professional Graphic Design Solutions</p>
+<div class="cta"><a class="btn pri" href="#portfolio">View My Work</a><a class="btn sec" href="#contact">Contact Me</a></div>
+</div>
+<div class="lg"><img src="images/logo.png" alt="FIRE GRAPHICS logo" width="360" height="360"></div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div><span>Poster Design</span><span>Logo Design</span><span>Flyer Design</span><span>Social Media</span><span>Business Cards</span><span>Banners</span><span>T-shirt Design</span><span>Custom Designs</span><span>Poster Design</span><span>Logo Design</span><span>Flyer Design</span><span>Social Media</span><span>Business Cards</span><span>Banners</span><span>T-shirt Design</span><span>Custom Designs</span></div></div>
+
+<section id="about"><div class="wrap about">
+<img src="images/methuja.jpg" alt="Portrait of D.M. Methuja Sandayuru at his design desk" loading="lazy" width="440" height="550">
+<div>
+<h2>Hi, I’m Methuja.</h2>
+<p>I’m D.M. Methuja Sandayuru, head graphic designer at FIRE GRAPHICS in Sri Lanka. I turn ideas into designs people notice: bold posters, memorable logos and social media visuals that make a brand look as good as it is.</p>
+<p>Every project starts with listening. I learn what you want to say and who needs to hear it, then design something clean, striking and ready to use. Whether it’s a shop opening, a festive greeting or a full brand, I give it the same care.</p>
+<div class="words" aria-label="What I stand for"><span>Design</span><span>Create</span><span>Innovate</span><span>Inspire</span></div>
+</div></div></section>
+
+<section id="services" style="background:var(--sf)"><div class="wrap">
+<h2>What I design</h2>
+<p class="lead">From a single poster to a full set of brand visuals, delivered ready to print or post.</p>
+<div class="svc">
+<div><h3>Poster Design</h3><p>Eye-catching posters for sales, events and greetings</p></div>
+<div><h3>Logo Design</h3><p>Simple, memorable marks for your brand</p></div>
+<div><h3>Flyer Design</h3><p>Clear flyers that get read</p></div>
+<div><h3>Social Media Designs</h3><p>Posts and stories that stop the scroll</p></div>
+<div><h3>Business Card Design</h3><p>Cards people keep</p></div>
+<div><h3>Banner Design</h3><p>Large-format banners for shops and events</p></div>
+<div><h3>T-shirt Design</h3><p>Artwork made for fabric</p></div>
+<div><h3>Custom Graphic Designs</h3><p>Tell me what you need</p></div>
+</div></div></section>
+
+<section id="portfolio"><div class="wrap">
+<h2>My portfolio</h2>
+<p class="lead">A selection of recent work. Click any design to see it larger.</p>
+<div class="filters" role="group" aria-label="Filter designs">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="business">Business</button><button aria-pressed="false" data-f="travel">Travel</button><button aria-pressed="false" data-f="festive">Festive</button><button aria-pressed="false" data-f="gaming">Gaming</button>
+</div>
+<div class="grid" id="grid">
+<button class="it" data-c="business" data-t="Exclusive Car Offers — sale poster"><img src="images/car-offers.jpg" alt="Exclusive car offers sale poster with a silver classic Mustang and checkered flags" loading="lazy"><span class="cap"><b>Exclusive Car Offers</b><span>Business · Sale poster</span></span></button>
+<button class="it" data-c="business" data-t="Car Wash Services — service poster"><img src="images/car-wash.jpg" alt="Car wash services poster with a red muscle car and bubbles" loading="lazy"><span class="cap"><b>Car Wash Services</b><span>Business · Service poster</span></span></button>
+<button class="it" data-c="festive" data-t="Merry Christmas — red and gold"><img src="images/christmas-gold.jpg" alt="Red and gold Merry Christmas poster with a vintage car inside a glass bauble" loading="lazy"><span class="cap"><b>Merry Christmas, Red &amp; Gold</b><span>Festive · Greeting poster</span></span></button>
+<button class="it" data-c="festive" data-t="Merry Christmas — playful Santa"><img src="images/christmas-playful.jpg" alt="Playful red Merry Christmas poster with Santa, reindeer and a snowy village" loading="lazy"><span class="cap"><b>Merry Christmas, Playful</b><span>Festive · Greeting poster</span></span></button>
+<button class="it" data-c="travel" data-t="Explore Sri Lanka — tour and travel post"><img src="images/explore-sri-lanka.jpg" alt="Red and white Sri Lanka tour and travel promotion with beach, sunset, monkeys and a lotus" loading="lazy"><span class="cap"><b>Explore Sri Lanka</b><span>Travel · Social media post</span></span></button>
+<button class="it" data-c="travel" data-t="Explore Sri Lanka — 4 days 3 nights"><img src="images/tour-4days.jpg" alt="Cream and gold Explore Sri Lanka travel post with Lotus Tower and beaches in arch frames" loading="lazy"><span class="cap"><b>4 Days 3 Nights Tour</b><span>Travel · Social media post</span></span></button>
+<button class="it" data-c="business" data-t="Limpa Patio — SUA Motors"><img src="images/sua-motors.jpg" alt="Blue and black vehicle showroom post with a modern car and car keys for SUA Motors" loading="lazy"><span class="cap"><b>SUA Motors</b><span>Business · Social media post</span></span></button>
+<button class="it" data-c="gaming" data-t="Victoria — esports match result"><img src="images/victoria.jpg" alt="Orange and white esports victory poster with game characters and match score" loading="lazy"><span class="cap"><b>Victoria</b><span>Gaming · Match result poster</span></span></button>
+<button class="it" data-c="travel" data-t="Sri Lanka — Colombo City"><img src="images/sri-lanka-colombo.jpg" alt="Dark green Sri Lanka banner with the national flag and Colombo skyline" loading="lazy"><span class="cap"><b>Sri Lanka, Colombo City</b><span>Travel · Banner</span></span></button>
+</div></div></section>
+
+<section id="why" style="background:var(--sf)"><div class="wrap">
+<h2>Why choose me</h2>
+<div class="why">
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.4 5.6L20 9l-4.2 3.9L17 19l-5-3-5 3 1.2-6.1L4 9l5.6-.4z"/></svg><h3>Creative designs</h3><p>Fresh layouts and bold ideas that make your message stand out.</p></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><h3>Professional quality</h3><p>Sharp, print-ready files with careful attention to detail.</p></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg><h3>Unique concepts</h3><p>Every design is made for you, never copied from a template.</p></div>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg><h3>Customer satisfaction</h3><p>I keep refining until you love the result.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap ct">
+<div>
+<h2>Let’s make something great.</h2>
+<p class="lead">Message me on WhatsApp for the fastest reply, or send your idea with the form.</p>
+<a class="big" href="https://wa.me/94705543988?text=Hi%20FIRE%20GRAPHICS%2C%20I%20would%20like%20to%20discuss%20a%20design." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-3.8-.9-3.2-1.3-5.2-4.5-5.4-4.7-.1-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/></svg>Chat on WhatsApp</a>
+<p class="num"><a href="tel:+94705543988">+94 70 554 3988</a></p>
+<div class="soc"><a href="https://www.instagram.com/firegraphics" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/firegraphics" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@firegraphics" target="_blank" rel="noopener">TikTok</a></div>
+</div>
+<form id="f" novalidate>
+<label>Your name<input name="n" autocomplete="name" required></label>
+<label>What do you need?<select name="s"><option>Poster Design</option><option>Logo Design</option><option>Flyer Design</option><option>Social Media Designs</option><option>Business Card Design</option><option>Banner Design</option><option>T-shirt Design</option><option>Custom Graphic Design</option></select></label>
+<label>Tell me about your project<textarea name="m" required></textarea></label>
+<button class="btn pri" type="submit">Send via WhatsApp</button>
+<p class="msg" id="msg" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<footer><img src="images/logo.png" alt="FIRE GRAPHICS"><span>© <span id="yr">2026</span> FIRE GRAPHICS · Sri Lanka</span><a href="#top">Back to top</a></footer>
+
+<a class="fab" href="https://wa.me/94705543988?text=Hi%20FIRE%20GRAPHICS%2C%20I%20would%20like%20to%20discuss%20a%20design." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-3.8-.9-3.2-1.3-5.2-4.5-5.4-4.7-.1-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Design preview"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img alt=""><button class="n" aria-label="Next">›</button><div class="t"></div></div>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const hd=$('header'),bg=$('.burger'),lk=$('#lk');
+addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>30),{passive:true});
+bg.onclick=()=>{const o=lk.classList.toggle('o');bg.setAttribute('aria-expanded',o)};
+$$('#lk a').forEach(a=>a.onclick=()=>{lk.classList.remove('o');bg.setAttribute('aria-expanded',false)});
+const secs=$$('main section[id]'),io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)$$('#lk a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>io.observe(s));
+$('#yr').textContent=new Date().getFullYear();
+// filters
+const items=$$('.it');
+$$('.filters button').forEach(b=>b.onclick=()=>{$$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x==b));items.forEach(i=>i.classList.toggle('h',b.dataset.f!='all'&&i.dataset.c!=b.dataset.f))});
+// lightbox
+const lb=$('#lb'),li=$('img',lb),lt=$('.t',lb);let cur=0,last;
+const vis=()=>items.filter(i=>!i.classList.contains('h'));
+function show(k){const v=vis();cur=(k+v.length)%v.length;const it=v[cur];li.src=$('img',it).src;li.alt=$('img',it).alt;lt.textContent=it.dataset.t+' ('+(cur+1)+'/'+v.length+')'}
+items.forEach(i=>i.onclick=()=>{last=i;show(vis().indexOf(i));lb.classList.add('o');document.body.style.overflow='hidden';$('.x',lb).focus()});
+const close=()=>{lb.classList.remove('o');document.body.style.overflow='';last&&last.focus()};
+$('.x',lb).onclick=close;$('.p',lb).onclick=()=>show(cur-1);$('.n',lb).onclick=()=>show(cur+1);
+lb.onclick=e=>{if(e.target==lb)close()};
+addEventListener('keydown',e=>{if(!lb.classList.contains('o'))return;if(e.key=='Escape')close();if(e.key=='ArrowLeft')show(cur-1);if(e.key=='ArrowRight')show(cur+1)});
+let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))});
+// form -> WhatsApp
+$('#f').onsubmit=e=>{e.preventDefault();const f=e.target,n=f.n.value.trim(),m=f.m.value.trim(),o=$('#msg');
+if(!n||!m){o.textContent='Please add your name and a few words about your project.';return}
+o.textContent='Opening WhatsApp…';
+open('https://wa.me/94705543988?text='+encodeURIComponent('Hi FIRE GRAPHICS, I’m '+n+'.\nI need: '+f.s.value+'\n\n'+m),'_blank','noopener')};
+</script>
+</body>
+</html>
